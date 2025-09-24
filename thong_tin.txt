@@ -1,0 +1,16 @@
+BACKEND : FLASK API
+FRONTEND : NODE.JS + REACT
+DATABASE : POSTGRESQL
+
+
+DEMO WEBSITE AI
+
+BACKEND : 
+flask 
+flask-cors ( cho phép nodejs truy cập api flask ( cross origin ) )
+psycopg2-binary ( kết nối tới PostgreSQL )
+flask-sqlalchemy ( ORM )
+python-dotenv ( quản lý biến môi trường )
+flask-migrate ( cập nhật bảng không mất dữ liệu ) ( flask db init tạo thư mục migrate ) ( flask db migrate -m "Thêm cột vào bảng" ) ( flask db upgrade )
+....
+

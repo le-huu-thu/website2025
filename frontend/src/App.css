@@ -1,0 +1,64 @@
+/* ====== Biến màu ====== */
+:root {
+  --bg-color: #fff;             /* nền chính */
+  --text-color: #000000;        /* chữ chính */
+  --link-color: #000000;        /* link */
+  --hover-color: #f0f0f0;       /* hover nền */
+  --submenu-bg: #fff;           /* nền submenu */
+  --submenu-border: #e6e6e6;    /* border submenu */
+  --icon-color: #000;           /* icon */
+  --placeholder-color: #212121; /* màu placeholder sáng */
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #f5f5f5;
+  --link-color: #f5f5f5;
+  --hover-color: #1f1f1f;
+  --submenu-bg: #1b1b1b;
+  --submenu-border: #333;
+  --icon-color: #f5f5f5;
+  --placeholder-color: #f5f5f5; /* màu placeholder tối */
+}
+
+/* ====== Toàn trang ====== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Đặt box-sizing toàn cục */
+* {
+  box-sizing: border-box;
+}
+
+/* ====== Placeholder cho input và textarea ====== */
+input::placeholder,
+textarea::placeholder {
+  color: var(--placeholder-color);
+  transition: color 0.5s ease;
+}
+
+/* Các tiền tố cho trình duyệt khác */
+input::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder {
+  color: var(--placeholder-color);
+  transition: color 0.5s ease;
+}
+
+input::-moz-placeholder,
+textarea::-moz-placeholder {
+  color: var(--placeholder-color);
+  opacity: 1;
+  transition: color 0.5s ease;
+}
+
+input:-ms-input-placeholder,
+textarea:-ms-input-placeholder {
+  color: var(--placeholder-color);
+  transition: color 0.5s ease;
+}

@@ -1,0 +1,117 @@
+.login-container {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* chiếm 100% chiều cao viewport */
+
+}
+
+.login-left {
+    padding: 20px;
+}
+
+.login-left h1 {
+    font-size: 50px;
+    opacity: 0;                     /* bắt đầu trong suốt */
+    transform: translateX(-50px);    /* bắt đầu lệch sang phải 50px */
+    animation: fadeInLeft 3s ease forwards; /* gán animation */
+}
+
+@keyframes fadeInLeft {
+    to {
+        opacity: 1;                 /* hiển thị đầy đủ */
+        transform: translateX(0);   /* về vị trí ban đầu */
+    }
+}
+
+.login-right {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* khoảng cách giữa các row (username, password, ...) */
+    /* hiệu ứng fade */
+    opacity: 0;               /* bắt đầu từ mờ */
+    animation: fadeIn 3s forwards; /* chạy animation 1 giây */
+}
+
+/* định nghĩa animation */
+@keyframes fadeIn {
+    to {
+        opacity: 1;           /* kết thúc là hiển thị đầy đủ */
+    }
+}
+
+.form-column {
+    display: flex;
+    flex-direction: column; /* label trên input */
+    margin-bottom: 15px;    /* khoảng cách giữa các hàng */
+}
+
+/* Nếu muốn input có cùng độ rộng */
+.form-column input {
+    width: 250px; /* hoặc 100% nếu muốn chiếm hết container */
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.form-group input {
+    border: none;                /* bỏ tất cả border */
+    border-bottom: 2px solid #333; /* chỉ có gạch chân dưới */
+    font-size: 1rem;
+    outline: none;               /* bỏ viền khi focus */
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    border-bottom-color: #747474; /* đổi màu gạch chân khi focus */
+}
+
+/* Bỏ nền autofill của Chrome/Edge */
+input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0px 1000px white inset; /* đặt màu nền bạn muốn */
+    -webkit-text-fill-color: #000; /* màu chữ */
+}
+
+.login-container button {
+    background-color: #333; /* màu nền nút */
+    color: white; /* màu chữ nút */
+    border: none; /* bỏ viền */
+    padding: 10px 20px; /* padding cho nút */
+    cursor: pointer; /* con trỏ khi hover */
+    transition: background-color 0.3s; /* hiệu ứng chuyển màu nền */
+    border-radius: 12px;
+
+}
+
+.social-login {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* khoảng cách giữa các nút social */
+    align-items: center; /* căn giữa các nút */
+}
+
+.social-login button {
+    border: none; /* bỏ viền */
+    cursor: pointer; /* con trỏ khi hover */
+    font-size: 20px; /* kích thước biểu tượng */
+    border-radius: 50%; /* bo tròn nút */
+    width: 50px;   /* chiều rộng */
+    height: 50px;  /* chiều cao */
+    display: flex; /* căn giữa icon bên trong */
+    justify-content: center; /* căn giữa theo chiều ngang */
+    align-items: center; /* căn giữa theo chiều dọc */
+    transition: background-color 0.3s; /* hiệu ứng chuyển màu nền */
+}
+
+.social-login button:hover {
+    background-color: var(--hover-color); /* đổi màu nền khi hover */
+}
